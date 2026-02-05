@@ -1,0 +1,8 @@
+/target
+/target
+**/*.rs.bk
+db.sqlite
+events.db
+events.db-shm
+events.db-wal
+.env
