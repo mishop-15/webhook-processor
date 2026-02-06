@@ -24,5 +24,4 @@ async fn main() {
 
     println!("server running on local host port 3000");
     axum::serve(listener, app).await.unwrap();
-
 }

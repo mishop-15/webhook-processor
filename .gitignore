@@ -1,8 +1,10 @@
-/target
-/target
+target/
+backend/target/
 **/*.rs.bk
-db.sqlite
-events.db
-events.db-shm
-events.db-wal
+*.db
+*.db-shm
+*.db-wal
 .env
+node_modules/
+.next/
+.DS_Store
